@@ -1,0 +1,13 @@
+name = "Mendable Anvils"
+filename = "MendableAnvils-forge-1.20-1.0.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/9p1fvkRO/versions/op8msjEB/MendableAnvils-forge-1.20-1.0.1.jar"
+hash-format = "sha512"
+hash = "bb2d915408cf411d3e8107cb54aa15a233d5d441952db48d70c9aba94de8a06ce57cde1c80a91693e1fb94d56fc0bbb247de29ea1a5d05ee0597543faa2a9367"
+
+[update]
+[update.modrinth]
+mod-id = "9p1fvkRO"
+version = "op8msjEB"

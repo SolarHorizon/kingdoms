@@ -1,0 +1,13 @@
+name = "More Critters"
+filename = "More Critters 1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b472dc0db0e0e429257817a72327754eaa218342"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7106731
+project-id = 1322511

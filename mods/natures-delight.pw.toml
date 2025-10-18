@@ -1,0 +1,13 @@
+name = "Nature's Delight"
+filename = "natures_delight-1.11-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "eda91bac66427e82d5894477334361198a0d8663"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6998587
+project-id = 1082132

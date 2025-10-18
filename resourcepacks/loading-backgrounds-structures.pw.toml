@@ -1,0 +1,13 @@
+name = "Loading Backgrounds - Structures"
+filename = "loadingbackgrounds-2.0.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/DERCGCA3/versions/sjmFKxZb/loadingbackgrounds-2.0.0.zip"
+hash-format = "sha512"
+hash = "8e76f832cdff1f9dd428912b6ad3c34bbb6302b95cd39c9e0dfd748ff2f30d4a6c466b7f0001ef23ffea73cf30c06a93d9e6d95ecf12c7a5d9f31a92840feee0"
+
+[update]
+[update.modrinth]
+mod-id = "DERCGCA3"
+version = "sjmFKxZb"

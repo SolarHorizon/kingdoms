@@ -1,0 +1,13 @@
+name = "Tectonic"
+filename = "tectonic-3.0.15-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "86434dddf357be9b29890f1bb2d3f879f39e212a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7105221
+project-id = 686836

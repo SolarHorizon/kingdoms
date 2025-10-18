@@ -1,0 +1,13 @@
+name = "[Let's Do] Camping"
+filename = "camping-forge-1.20.1-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f4c4f06b6a72681d09f5dfe33319e41c0b83b85b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7036211
+project-id = 1072398

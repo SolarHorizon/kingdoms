@@ -1,0 +1,12 @@
+name = "Kingdoms 4"
+version = "2.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "411723c280a926490fcf1f0d2691ec857fd77c5f9a83ad7764c2a79b91cf8824"
+
+[versions]
+forge = "47.4.0"
+minecraft = "1.20.1"

@@ -1,0 +1,13 @@
+name = "Dusty Decorations"
+filename = "DustyDecorations_1.20.1Forge_V1.8.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8e27199337e54437a284c98e5d89368fab91f8d7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7093771
+project-id = 843344

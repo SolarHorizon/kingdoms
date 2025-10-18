@@ -1,0 +1,13 @@
+name = "Mischief Illagers"
+filename = "mischief_illagers-1.2-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BiEgQKpJ/versions/HJATBmva/mischief_illagers-1.2-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "bc032a99c2c63ccbf51e90f7b31d3b093c8011a546d0d97c2f53689a39e038b1bcaf3d3507d5c121017be7299f1e90e2548e275954de150704da9a8b03d6bcac"
+
+[update]
+[update.modrinth]
+mod-id = "BiEgQKpJ"
+version = "HJATBmva"
