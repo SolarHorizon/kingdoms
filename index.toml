@@ -1089,10 +1089,6 @@ file = "config/zetter-client.toml"
 hash = "6d5b86eb3a3a5b7f1c8c9724e5f81c30d816c1ea48f725c64ff5769fbf025fb6"
 
 [[files]]
-file = "mods/ColourfulLlamas-1.20.1-1.1.jar"
-hash = "572cb0c5381f547c77f3cb9bc0d7ea7e91cb7bad0d14a9a8217a696c06e9c334"
-
-[[files]]
 file = "mods/alekiships.pw.toml"
 hash = "1a15600bfc496f94f93da7062f19ce4a403478936600953c32e38235818a9027"
 metafile = true

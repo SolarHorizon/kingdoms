@@ -1,11 +1,11 @@
-name = "Kingdoms 4"
-version = "2.1"
+name = "Kingdoms"
+version = "4.2.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "6a5c49ddf9c2b34e404d66582278068d6d6101490e382be304f5b9355ef40818"
+hash = "cde5dddf0103bb7a44f3cec8fcb3d1a375bdf5195bcf115789752fd3ef1e3a3c"
 
 [versions]
 forge = "47.4.0"
